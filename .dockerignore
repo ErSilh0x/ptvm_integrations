@@ -1,0 +1,29 @@
+# The Dockerfile copies application source explicitly (COPY <file> ... /app/),
+# so this file only keeps secrets, junk and bulky dirs out of the build context.
+
+# Secrets — never send to the build context
+.env
+.env_copy
+
+# VCS / editor / OS cruft
+.git
+.gitignore
+.dockerignore
+.DS_Store
+**/.DS_Store
+
+# Python bytecode caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Runtime data (bind-mounted at runtime, must not be baked in)
+logs/
+out_csv/
+reports/
+
+# Docs and resources not needed at runtime
+README.md
+LICENSE
+img/
+3resources/

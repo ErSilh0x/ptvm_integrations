@@ -1,0 +1,34 @@
+*
+
+!.gitignore
+!.dockerignore
+!.env_copy
+!Dockerfile
+!LICENSE
+!README.md
+!README_en.md
+
+!img/
+!img/xls_aut.png
+!img/ptvm_network_diagram.gif
+!img/ptvm_network_diagram_en.gif
+!img/run_list.png
+
+# Keep the runtime output directories in the tree (via .gitkeep) but ignore
+# their generated contents (logs, CSV exports, xlsx reports).
+!logs/
+!logs/.gitkeep
+!reports/
+!reports/.gitkeep
+!out_csv/
+!out_csv/.gitkeep
+
+!run_all.py
+!clean_duplicates.py
+!clean_assets.py
+!export_failed_auth.py
+!config.py
+!ptvm.py
+!notifier.py
+!log_file.py
+!requirements.txt
